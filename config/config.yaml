@@ -1,0 +1,19 @@
+project:
+  name: "EWS Graduation Delay Prediction"
+  random_state: 42
+
+data:
+  n_samples: 150
+  raw_pertama: "data/raw/dataset_pertama.csv"
+  raw_label_akademik: "data/raw/dataset_label_akademik.csv"
+  raw_label_matkul: "data/raw/dataset_label_matkul.csv"
+  processed_file: "data/processed/ews_clean.csv"
+
+model:
+  test_size: 0.2
+  use_smote: true
+  cv_folds: 5
+
+outputs:
+  metrics_json: "results/metrics.json"
+  cm_plot: "results/confusion_matrix.png"

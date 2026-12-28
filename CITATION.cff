@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Early Warning System (EWS) Graduation Delay Prediction - Reproducible Pipeline"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Khawatimi"
+    given-names: "Husnul"
+repository-code: "https://github.com/alpatimi/ews-capstone"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-28

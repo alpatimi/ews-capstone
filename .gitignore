@@ -1,0 +1,15 @@
+# Data & Results (generated / sensitive)
+data/raw/*.csv
+data/processed/*.csv
+results/*
+!results/.gitkeep
+
+# Quarto & Python cache
+.quarto/
+*_files/
+__pycache__/
+*.pyc
+.pixi/
+# pixi environments
+.pixi/*
+!.pixi/config.toml

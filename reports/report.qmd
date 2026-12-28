@@ -1,0 +1,28 @@
+---
+title: "Early Warning System (EWS) Graduation Delay Prediction"
+author: "Husnul Khawatimi"
+format:
+  html:
+    embed-resources: true
+    toc: true
+execute:
+  echo: false
+---
+
+## Overview
+
+Laporan ini menyajikan hasil pipeline *reproducible* untuk memprediksi keterlambatan kelulusan mahasiswa menggunakan data simulasi (150 sampel) yang meniru struktur 3 tabel akademik (`dataset_pertama`, `dataset_label_akademik`, dan `dataset_label_matkul`).
+
+```{python}
+import json, platform, sys
+import pandas as pd
+import sklearn, imblearn
+
+with open("../results/metrics.json") as f:
+    m = json.load(f)
+
+df = pd.read_csv("../data/processed/ews_clean.csv")
+
+
+
+
