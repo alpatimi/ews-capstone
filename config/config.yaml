@@ -3,10 +3,20 @@ project:
   random_state: 42
 
 data:
+  # Pilih: "synthetic" (default, publik) atau "real" (data asli lokal/private)
+  mode: "synthetic"
   n_samples: 150
-  raw_pertama: "data/raw/dataset_pertama.csv"
-  raw_label_akademik: "data/raw/dataset_label_akademik.csv"
-  raw_label_matkul: "data/raw/dataset_label_matkul.csv"
+
+  synthetic:
+    pertama: "data/synthetic/dataset_pertama.csv"
+    label_akademik: "data/synthetic/dataset_label_akademik.csv"
+    label_matkul: "data/synthetic/dataset_label_matkul.csv"
+
+  real:
+    pertama: "data/raw/dataset_pertama.csv"
+    label_akademik: "data/raw/dataset_label_akademik.csv"
+    label_matkul: "data/raw/dataset_label_matkul.csv"
+
   processed_file: "data/processed/ews_clean.csv"
 
 model:

@@ -5,11 +5,14 @@ import pandas as pd
 with open("config/config.yaml") as f:
     cfg = yaml.safe_load(f)
 
-df1 = pd.read_csv(cfg["data"]["raw_pertama"])
-df2 = pd.read_csv(cfg["data"]["raw_label_akademik"])
-df3 = pd.read_csv(cfg["data"]["raw_label_matkul"])
+mode = cfg["data"]["mode"]
+paths = cfg["data"][mode]
+print(f"Preprocessing menggunakan data mode: '{mode}'")
 
-# Samakan tipe merge key ID_RECORD menjadi int
+df1 = pd.read_csv(paths["pertama"])
+df2 = pd.read_csv(paths["label_akademik"])
+df3 = pd.read_csv(paths["label_matkul"])
+
 for df in (df1, df2, df3):
     df["ID_RECORD"] = pd.to_numeric(df["ID_RECORD"], errors="coerce").astype("Int64")
 
