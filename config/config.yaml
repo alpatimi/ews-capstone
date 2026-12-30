@@ -3,7 +3,6 @@ project:
   random_state: 42
 
 data:
-  # Pilih: "synthetic" (default, publik) atau "real" (data asli lokal/private)
   mode: "synthetic"
   n_samples: 150
 
